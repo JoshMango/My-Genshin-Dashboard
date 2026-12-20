@@ -1,6 +1,36 @@
 import { expect, test, type Page } from "@playwright/test";
 import { slots, type Character } from "../../lib/model";
 
+test("reviews a GOOD upload, plans owned builds and keeps guidance local by default", async ({
+  page,
+}) => {
+  await stubCatalog(page);
+  await page.goto("/");
+  await page.getByRole("dialog").getByText("Upload GOOD file").click();
+  await page
+    .locator(".good-import input[type=file]")
+    .setInputFiles("public/demo.good.json");
+  await expect(page.getByText("Review GOOD snapshot")).toBeVisible();
+  await page.getByText("Confirm import").click();
+  await page.getByText(/Plan builds & Abyss teams/).click();
+  await page.reload();
+  await page.getByRole("button", { name: "Plan owned builds" }).click();
+  await expect(
+    page.getByText("Recommended builds", { exact: true }),
+  ).toBeVisible();
+  await expect(page.locator(".plan-side .plan-member")).toHaveCount(4);
+  await page.getByText("Compare stats & targets").first().click();
+  await expect(page.getByRole("columnheader", { name: "Aim" })).toBeVisible();
+  await page.getByLabel("Ask about this plan").fill("energy recharge");
+  await expect(page.getByText(/If bursts miss/)).toBeVisible();
+  await expect(page.getByRole("button", { name: "Ask AI" })).toBeDisabled();
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth + 1,
+    ),
+  ).toBeTruthy();
+});
+
 const avatar = (
   id: number,
   element: string,

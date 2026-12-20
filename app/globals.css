@@ -1,4 +1,67 @@
-@import "tailwindcss";
+@import "tailwindcss" source(none);
+@source "./";
+@source "../components";
+.plan,
+.plan fieldset,
+.plan * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.plan summary,
+.discovery-result summary {
+  cursor: pointer;
+  color: var(--accent);
+  padding: 0.55rem 0;
+  font-weight: 600;
+}
+.plan-grid,
+.plan-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  gap: 0.85rem;
+}
+.plan-side {
+  border-top: 1px solid var(--line);
+  padding-block: 1.1rem;
+}
+.plan-metrics {
+  grid-template-columns: repeat(3, 1fr);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.plan-metrics strong,
+.plan-member h4 {
+  display: block;
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+.plan-member,
+.plan-metrics > div {
+  border: 1px solid color-mix(in srgb, var(--line) 55%, transparent);
+  border-radius: var(--radius);
+  padding: clamp(0.65rem, 2vw, 1.1rem);
+  background: var(--panel-deep);
+}
+.plan-member small {
+  display: block;
+  color: var(--muted);
+}
+.plan-piece,
+.plan td {
+  border-top: 1px solid var(--line);
+  padding-block: 0.45rem;
+}
+.plan table {
+  width: 100%;
+  font-size: 0.9rem;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+.plan input[type="checkbox"] {
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--accent);
+}
 
 @font-face {
   font-family: "Crimson Pro";

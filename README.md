@@ -2,6 +2,12 @@
 
 A Genshin Impact fan dashboard for inspecting public showcases, planning teams, and comparing builds.
 
+## Try the planner
+
+Open **Roster → Upload GOOD file → Preview demo inventory**. Back up any existing GOOD snapshot before confirming replacement. For an isolated demonstration use a fresh browser profile. Open **Teams → Builds & Abyss**, choose one or both teams, and search. Compare the swap list, energy targets and estimated damage, then use Simulate for a supported rotation. The demo uses synthetic items. A public Enka catalog connection is required. No HoYoverse login or AI credentials are needed for planning.
+
+See [planner architecture, evaluation and limits](PLANNER.md) for the optional remote assistant, release checks and known gaps.
+
 ## Local development
 
 Use Node.js 22 or 24 and pnpm. Run `pnpm install --frozen-lockfile`, then `pnpm dev` and open `http://localhost:3000`.

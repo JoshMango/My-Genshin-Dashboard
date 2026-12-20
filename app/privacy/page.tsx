@@ -21,6 +21,16 @@ export default function PrivacyPage() {
         calculations run in your browser. You can download your roster and teams
         as JSON or clear this site’s storage to remove local copies.
       </p>
+      <h2>Optional plan assistant</h2>
+      <p>
+        Local guidance works without sending your plan. If you enable remote
+        answers and submit a question, our server and OpenAI process your
+        question and selected plan summaries (character names, roles, equipment
+        names, energy and estimated damage). Do not include personal
+        information. The dashboard does not save conversations. The provider may
+        retain operational logs. Raw GOOD files are never submitted by the
+        assistant.
+      </p>
       <h2>External data and images</h2>
       <p>
         Enka.Network serves game images. GitHub hosts the public catalog and

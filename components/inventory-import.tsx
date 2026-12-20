@@ -12,10 +12,15 @@ export function InventoryImport() {
   const [json, setJson] = useState("");
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
+  const [preview, setPreview] = useState<{
+    data: NonNullable<typeof good>;
+    result: ReturnType<typeof normalizeGood>;
+  }>();
 
   async function submit(raw: string) {
     setNotice("");
     setBusy(true);
+    setPreview(undefined);
     try {
       if (raw.length > 2_000_000)
         throw new Error("Choose a JSON file under 2 MB.");
@@ -32,14 +37,15 @@ export function InventoryImport() {
         );
       const catalog = await loadCatalog();
       const result = normalizeGood(good, catalog);
-      if (!importGood(good, result.characters))
-        throw new Error(
-          "Browser storage is unavailable or full. Your previous import is still available.",
+      if (
+        !result.characters.length &&
+        !result.artifacts.length &&
+        !result.inventory.length
+      )
+        throw Error(
+          "No recognized characters or equipment. Check the scanner export and catalog.",
         );
-      setNotice(
-        `Imported ${result.characters.length} characters and ${result.artifacts.length} artifacts.${result.unmatched ? ` ${result.unmatched} character entries had no catalog match.` : ""}`,
-      );
-      setJson("");
+      setPreview({ data: good, result });
     } catch (error) {
       setNotice(
         error instanceof Error
@@ -139,7 +145,76 @@ export function InventoryImport() {
           weapons in the imported inventory
         </p>
       )}
+      {preview && (
+        <div className="panel stack">
+          <h3>Review GOOD snapshot</h3>
+          <p>
+            {preview.result.characters.length} characters ·{" "}
+            {preview.result.inventory.length} weapons ·{" "}
+            {preview.result.artifacts.length} artifacts
+          </p>
+          <p>
+            {preview.result.unmatched} unmatched characters ·{" "}
+            {(preview.data.weapons?.length ?? 0) -
+              preview.result.inventory.length}{" "}
+            unknown weapons ·{" "}
+            {preview.result.artifacts.filter((a) => !a.setId).length} unknown
+            sets
+          </p>
+          {!preview.result.characters.length && (
+            <p>Equipment only. This file cannot generate a roster.</p>
+          )}
+          {good && (
+            <p>
+              Replaces your previous GOOD import ({good.characters?.length ?? 0}{" "}
+              characters). Export it first to keep a backup. Manual builds and
+              UID data stay separate.
+            </p>
+          )}
+          <div className="input-row">
+            <button
+              onClick={() => {
+                if (importGood(preview.data, preview.result.characters)) {
+                  setNotice(
+                    "Imported GOOD snapshot. Reimport after in-game changes.",
+                  );
+                  setPreview(undefined);
+                  setJson("");
+                } else
+                  setNotice(
+                    "Browser storage unavailable or full. Previous data preserved.",
+                  );
+              }}
+            >
+              Confirm import
+            </button>
+            <button className="quiet" onClick={() => setPreview(undefined)}>
+              Cancel
+            </button>
+          </div>
+        </div>
+      )}
       <p role="status">{notice}</p>
+      {good && <a href="/teams?tab=plan">Plan builds &amp; Abyss teams →</a>}
+      <button
+        type="button"
+        className="quiet"
+        disabled={busy}
+        onClick={async () => {
+          try {
+            const r = await fetch("/demo.good.json");
+            if (!r.ok) throw Error();
+            await submit(await r.text());
+          } catch {
+            setNotice("Demo file could not load.");
+          }
+        }}
+      >
+        Preview demo inventory
+      </button>
+      <a href="/demo.good.json" download>
+        Download synthetic demo inventory
+      </a>
     </div>
   );
 }

@@ -158,8 +158,8 @@ function directDamage(character: Character, rotation: Rotation) {
   };
 }
 
-export const estimator: SimulationEngine = {
-  simulate({ team, rotation }) {
+export const estimator = {
+  simulate({ team, rotation }: SimulationRequest): SimulationResult {
     const lineup = team.slots.filter(
       (character): character is Character => !!character,
     );

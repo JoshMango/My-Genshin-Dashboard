@@ -226,6 +226,18 @@ export function buildCharacter(
     (base.atk ?? 0) +
     (options.weapon?.stats.find((stat) => stat.key === "atk")?.value ?? 0);
   const artifacts = options.artifacts ?? [];
+  const counts = new Map<string, number>();
+  for (const a of artifacts)
+    if (a.setId) counts.set(a.setId, (counts.get(a.setId) ?? 0) + 1);
+  for (const [id, n] of counts) {
+    if (n < 2) continue;
+    for (const [code, amount] of Object.entries(
+      catalog.relics.Sets[id]?.AddProps ?? {},
+    )) {
+      const bonus = metadataStat(Number(code), amount);
+      if (bonus) stats[bonus.key] = (stats[bonus.key] ?? 0) + bonus.value;
+    }
+  }
   return {
     ...identity,
     id,

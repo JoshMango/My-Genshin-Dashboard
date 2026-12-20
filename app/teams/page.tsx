@@ -2,20 +2,23 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { TeamBuilder } from "@/components/team-builder";
 import { TeamDiscovery } from "@/components/team-discovery";
+import { Planner } from "@/components/planner";
 export const metadata: Metadata = { title: "Teams" };
 export default async function TeamsPage({
   searchParams,
 }: {
   searchParams: Promise<{ tab?: string }>;
 }) {
-  const discover = (await searchParams).tab === "discover";
+  const { tab } = await searchParams;
+  const discover = tab === "discover";
+  const plan = tab === "plan";
   return (
     <>
       <nav aria-label="Team tools" className="input-row team-tabs">
         <Link
           href="/teams?tab=builder"
-          className={discover ? "button quiet" : "button"}
-          aria-current={!discover ? "page" : undefined}
+          className={discover || plan ? "button quiet" : "button"}
+          aria-current={!discover && !plan ? "page" : undefined}
         >
           Builder
         </Link>
@@ -26,8 +29,15 @@ export default async function TeamsPage({
         >
           Discover
         </Link>
+        <Link
+          href="/teams?tab=plan"
+          className={plan ? "button" : "button quiet"}
+          aria-current={plan ? "page" : undefined}
+        >
+          Builds &amp; Abyss
+        </Link>
       </nav>
-      {discover ? <TeamDiscovery /> : <TeamBuilder />}
+      {plan ? <Planner /> : discover ? <TeamDiscovery /> : <TeamBuilder />}
     </>
   );
 }

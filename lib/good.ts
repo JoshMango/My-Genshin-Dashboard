@@ -51,7 +51,11 @@ type GoodCharacter = Entry & {
   talent: { auto: number; skill: number; burst: number };
   element?: string;
 };
-type GoodWeapon = Entry & { refinement: number; location: string };
+type GoodWeapon = Entry & {
+  refinement: number;
+  location: string;
+  lock?: boolean;
+};
 type GoodArtifact = {
   setKey: string;
   slotKey: keyof typeof goodSlots;
@@ -95,6 +99,7 @@ function validWeapon(value: unknown) {
   return (
     record(value) &&
     typeof value.location === "string" &&
+    (value.lock === undefined || typeof value.lock === "boolean") &&
     inRange(value.refinement, 1, 5) &&
     Number.isInteger(value.refinement) &&
     validEntry(value)
@@ -104,6 +109,7 @@ function validArtifact(value: unknown) {
   return (
     record(value) &&
     typeof value.setKey === "string" &&
+    (value.lock === undefined || typeof value.lock === "boolean") &&
     typeof value.location === "string" &&
     typeof value.slotKey === "string" &&
     Object.hasOwn(goodSlots, value.slotKey) &&
@@ -233,20 +239,30 @@ export function normalizeGood(data: Good, catalog: Catalog) {
   const result: Character[] = [];
   const artifacts: Artifact[] = [];
   const equipped = new Map<string, Artifact[]>();
-  const weapons = new Map<string, ReturnType<typeof catalogWeapon>>();
-  (data.weapons ?? []).forEach((weapon) => {
-    if (weapon.location)
-      weapons.set(
-        weapon.location,
-        catalogWeapon(
-          weaponIndex.get(gameDataKey(weapon.key)) ?? "",
-          weapon.level,
-          weapon.ascension,
-          weapon.refinement,
-          catalog,
-        ),
-      );
+  const owners = new Map<string, string>();
+  const inventory = (data.weapons ?? []).flatMap((weapon, index) => {
+    const item = catalogWeapon(
+      weaponIndex.get(gameDataKey(weapon.key)) ?? "",
+      weapon.level,
+      weapon.ascension,
+      weapon.refinement,
+      catalog,
+    );
+    return item
+      ? [
+          {
+            ...item,
+            copy: "weapon-" + index,
+            location: weapon.location,
+            lock: weapon.lock,
+            type: catalog.weapons[item.id].WeaponType,
+          },
+        ]
+      : [];
   });
+  const weapons = new Map(
+    inventory.filter((w) => w.location).map((w) => [w.location, w]),
+  );
   (data.artifacts ?? []).forEach((item, index) => {
     const piece = makeArtifact(catalog, {
       id: `good-${index}`,
@@ -282,6 +298,7 @@ export function normalizeGood(data: Good, catalog: Catalog) {
     );
     if (!entry || result.some((character) => character.id === entry.id))
       continue;
+    owners.set(item.key, entry.id);
     result.push(
       buildCharacter(entry.id, catalog, {
         source: "good",
@@ -296,6 +313,11 @@ export function normalizeGood(data: Good, catalog: Catalog) {
   }
   return {
     characters: result,
+    owners,
+    inventory,
+    locations: new Map(
+      artifacts.map((a, i) => [a.id, data.artifacts![i].location]),
+    ),
     artifacts,
     unmatched: (data.characters?.length ?? 0) - result.length,
   };

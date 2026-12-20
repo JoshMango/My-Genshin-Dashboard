@@ -1,6 +1,7 @@
 import archetypes from "@/data/archetypes.json";
 import overrides from "@/data/character-tags.json";
 import { characterGroup } from "@/lib/builds";
+import { artifactScore, recommendBuild } from "./artifacts";
 import { elements, type Character, type Element } from "@/lib/model";
 import {
   characterRoles,
@@ -71,6 +72,7 @@ export type DiscoveryRequest = {
   exclude: string;
   allowUnowned: boolean;
   limit: number;
+  requireSustain?: boolean;
 };
 type Breakdown = {
   reaction: number;
@@ -108,18 +110,31 @@ const commonCores = [
   ["Fischl", "Nahida", "Keqing"],
 ];
 
-function buildInvestment(character: Character) {
-  const weapon = character.weapon ? (character.weapon.level / 90) * 3 : 0;
+function buildInvestment(character: Character, goal: Goal) {
+  const profile = recommendBuild(character, {
+    id: "",
+    name: "",
+    goal,
+    slots: [character],
+  });
+  const talents =
+    character.talents.reduce((sum, t) => sum + Math.min(t.level, 10), 0) / 30;
+  const weapon = character.weapon
+    ? (character.weapon.level / 90) * 0.75 + character.weapon.refinement * 0.03
+    : 0;
   const artifacts = character.artifacts.reduce(
-    (sum, item) => sum + (item.level / 20) * 0.55 + item.substats.length * 0.09,
+    (sum, item) =>
+      sum +
+      (artifactScore(item, profile) / 100) * (0.4 + (0.6 * item.level) / 20),
     0,
   );
   return Math.min(
     5,
     character.level / 90 +
-      weapon * 0.55 +
-      artifacts * 0.6 +
-      character.constellation * 0.15,
+      weapon +
+      talents * 0.6 +
+      artifacts * 0.55 +
+      character.constellation * 0.1,
   );
 }
 
@@ -180,7 +195,7 @@ export function discover(input: DiscoveryRequest): DiscoveryResponse {
             ? 1
             : 0,
         investment: ownedGroups.has(characterGroup(character.id))
-          ? buildInvestment(character)
+          ? buildInvestment(character, goal)
           : 0,
       };
     },
@@ -238,6 +253,8 @@ export function discover(input: DiscoveryRequest): DiscoveryResponse {
             continue;
 
           const roleMask = a.roles | b.roles | c.roles | d.roles;
+          if (input.requireSustain && !(roleMask & roleBit("sustain")))
+            continue;
           const fieldCount = a.on + b.on + c.on + d.on;
           if (
             !(roleMask & damage) ||

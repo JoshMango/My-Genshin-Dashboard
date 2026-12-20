@@ -1,0 +1,1635 @@
+{
+  "format": "GOOD",
+  "version": 3,
+  "source": "Synthetic dashboard demo",
+  "characters": [
+    {
+      "key": "Nahida",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Xingqiu",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 8
+      }
+    },
+    {
+      "key": "KukiShinobu",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Fischl",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Bennett",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Xiangling",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Sucrose",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Yelan",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Kaeya",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 8
+      }
+    },
+    {
+      "key": "Jean",
+      "level": 90,
+      "ascension": 6,
+      "constellation": 0,
+      "talent": {
+        "auto": 6,
+        "skill": 8,
+        "burst": 8
+      }
+    }
+  ],
+  "weapons": [
+    {
+      "key": "SacrificialFragments",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Nahida"
+    },
+    {
+      "key": "SacrificialSword",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Xingqiu"
+    },
+    {
+      "key": "IronSting",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "KukiShinobu"
+    },
+    {
+      "key": "TheStringless",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Fischl"
+    },
+    {
+      "key": "FavoniusSword",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Bennett"
+    },
+    {
+      "key": "DragonsBane",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Xiangling"
+    },
+    {
+      "key": "ThrillingTalesOfDragonSlayers",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Sucrose"
+    },
+    {
+      "key": "FavoniusWarbow",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Yelan"
+    },
+    {
+      "key": "FavoniusSword",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Kaeya"
+    },
+    {
+      "key": "AmenomaKageuchi",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": "Jean"
+    },
+    {
+      "key": "FavoniusSword",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": ""
+    },
+    {
+      "key": "IronSting",
+      "level": 90,
+      "ascension": 6,
+      "refinement": 1,
+      "location": ""
+    }
+  ],
+  "artifacts": [
+    {
+      "slotKey": "flower",
+      "setKey": "DeepwoodMemories",
+      "location": "Nahida",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "plume",
+      "setKey": "DeepwoodMemories",
+      "location": "Nahida",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "sands",
+      "setKey": "DeepwoodMemories",
+      "location": "Nahida",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "goblet",
+      "setKey": "DeepwoodMemories",
+      "location": "Nahida",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "circlet",
+      "setKey": "DeepwoodMemories",
+      "location": "Nahida",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "flower",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Xingqiu",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "plume",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Xingqiu",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "sands",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Xingqiu",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "goblet",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Xingqiu",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "circlet",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Xingqiu",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "flower",
+      "setKey": "GildedDreams",
+      "location": "KukiShinobu",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "plume",
+      "setKey": "GildedDreams",
+      "location": "KukiShinobu",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "sands",
+      "setKey": "GildedDreams",
+      "location": "KukiShinobu",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "goblet",
+      "setKey": "GildedDreams",
+      "location": "KukiShinobu",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "circlet",
+      "setKey": "GildedDreams",
+      "location": "KukiShinobu",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "flower",
+      "setKey": "GoldenTroupe",
+      "location": "Fischl",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "plume",
+      "setKey": "GoldenTroupe",
+      "location": "Fischl",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "sands",
+      "setKey": "GoldenTroupe",
+      "location": "Fischl",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "goblet",
+      "setKey": "GoldenTroupe",
+      "location": "Fischl",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "circlet",
+      "setKey": "GoldenTroupe",
+      "location": "Fischl",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "flower",
+      "setKey": "NoblesseOblige",
+      "location": "Bennett",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "plume",
+      "setKey": "NoblesseOblige",
+      "location": "Bennett",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "sands",
+      "setKey": "NoblesseOblige",
+      "location": "Bennett",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "goblet",
+      "setKey": "NoblesseOblige",
+      "location": "Bennett",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "circlet",
+      "setKey": "NoblesseOblige",
+      "location": "Bennett",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "flower",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Xiangling",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "plume",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Xiangling",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "sands",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Xiangling",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "goblet",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Xiangling",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "circlet",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Xiangling",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "flower",
+      "setKey": "ViridescentVenerer",
+      "location": "Sucrose",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "plume",
+      "setKey": "ViridescentVenerer",
+      "location": "Sucrose",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "sands",
+      "setKey": "ViridescentVenerer",
+      "location": "Sucrose",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "goblet",
+      "setKey": "ViridescentVenerer",
+      "location": "Sucrose",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "circlet",
+      "setKey": "ViridescentVenerer",
+      "location": "Sucrose",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "flower",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Yelan",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "plume",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Yelan",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "sands",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Yelan",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "goblet",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Yelan",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "eleMas",
+          "value": 19
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "circlet",
+      "setKey": "EmblemOfSeveredFate",
+      "location": "Yelan",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "flower",
+      "setKey": "BlizzardStrayer",
+      "location": "Kaeya",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "plume",
+      "setKey": "BlizzardStrayer",
+      "location": "Kaeya",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "sands",
+      "setKey": "BlizzardStrayer",
+      "location": "Kaeya",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "goblet",
+      "setKey": "BlizzardStrayer",
+      "location": "Kaeya",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "circlet",
+      "setKey": "BlizzardStrayer",
+      "location": "Kaeya",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "flower",
+      "setKey": "ViridescentVenerer",
+      "location": "Jean",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "plume",
+      "setKey": "ViridescentVenerer",
+      "location": "Jean",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "sands",
+      "setKey": "ViridescentVenerer",
+      "location": "Jean",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "enerRech_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "goblet",
+      "setKey": "ViridescentVenerer",
+      "location": "Jean",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "circlet",
+      "setKey": "ViridescentVenerer",
+      "location": "Jean",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "critRate_",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "flower",
+      "setKey": "GildedDreams",
+      "location": "",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "hp",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "plume",
+      "setKey": "GildedDreams",
+      "location": "",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "atk",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "sands",
+      "setKey": "GildedDreams",
+      "location": "",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "goblet",
+      "setKey": "GildedDreams",
+      "location": "",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "slotKey": "circlet",
+      "setKey": "GildedDreams",
+      "location": "",
+      "level": 20,
+      "rarity": 5,
+      "mainStatKey": "eleMas",
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 14
+        },
+        {
+          "key": "def_",
+          "value": 10.2
+        },
+        {
+          "key": "hp_",
+          "value": 5.8
+        },
+        {
+          "key": "def",
+          "value": 39
+        }
+      ]
+    }
+  ]
+}

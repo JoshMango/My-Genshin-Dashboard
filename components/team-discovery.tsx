@@ -22,6 +22,7 @@ import { useOpenCharacter } from "./character-drawer";
 import { useDashboard } from "./dashboard-state";
 import { GameIcon } from "./game-icon";
 import { useCatalog } from "./use-catalog";
+import { Planner } from "./planner";
 
 type Results = DiscoveryResponse & {
   goal: Goal;
@@ -29,7 +30,7 @@ type Results = DiscoveryResponse & {
 };
 
 export function TeamDiscovery() {
-  const { characters, setDraft, saved, setSaved } = useDashboard();
+  const { characters, setDraft, saved, setSaved, roster } = useDashboard();
   const [goal, setGoal] = useState(defaultGoal);
   const [allow, setAllow] = useState(false);
   const { catalog, failure, retry } = useCatalog(allow);
@@ -378,6 +379,15 @@ export function TeamDiscovery() {
                     Simulate
                   </button>
                 </div>
+                {roster.good &&
+                  members.every((m) =>
+                    roster.imported.some((c) => c.id === m.id),
+                  ) && (
+                    <details>
+                      <summary>Plan all four builds from GOOD</summary>
+                      <Planner fixed={team} />
+                    </details>
+                  )}
               </article>
             );
           })}

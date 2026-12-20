@@ -31,7 +31,7 @@ function redisConfig() {
     return { url: KV_REST_API_URL, token: KV_REST_API_TOKEN };
 }
 
-async function redis<T>(command: (string | number)[]): Promise<T> {
+export async function redis<T>(command: (string | number)[]): Promise<T> {
   const config = redisConfig();
   if (!config) throw new Error("Redis is not configured.");
   const { url, token } = config;
